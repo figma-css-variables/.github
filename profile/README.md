@@ -1,7 +1,7 @@
 <h1 align="center">Welcome to the Figma CSS Variables Plugin community!</h1>
 <br/>
 
-Export your design tokens to **9 languages** — from CSS to TypeScript, SwiftUI, and Flutter — and deploy them directly to GitHub or GitLab.
+Export your design tokens to **9 languages**, from CSS to TypeScript, SwiftUI and Flutter. Deploy them directly to GitHub, GitLab, Azure DevOps or Bitbucket.
 
 ![Design Tokens Export & Deploy](https://yoriiis.github.io/cdn/static/figma-css-variables/cover-1.png)
 
